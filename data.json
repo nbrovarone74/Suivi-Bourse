@@ -1,14 +1,14 @@
 {
- "maj": "2026-12-14T12:51:23.907404Z",
+ "maj": "2026-12-15T10:37:48.481797Z",
  "actions": [
   {
    "ticker": "AI.PA",
    "nom": "AIR LIQUIDE",
    "secteur": "Basic Materials",
    "devise": "EUR",
-   "cours": 185.06,
-   "var": 0.11902252,
-   "per": 33.344143,
+   "cours": 184.32,
+   "var": -0.27056277,
+   "per": 33.21081,
    "ca": 27045900288,
    "resultat": 3539399936,
    "div_rate": 3.36,
@@ -65,16 +65,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "AIR.PA",
    "nom": "AIRBUS SE",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 201.95,
-   "var": -0.32083374,
-   "per": 25.891026,
+   "cours": 199.34,
+   "var": -0.57855546,
+   "per": 25.55641,
    "ca": 76629000192,
    "resultat": 6167000064,
    "div_rate": 3.2,
@@ -129,15 +129,15 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "ALO.PA",
    "nom": "ALSTOM",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 8.862,
-   "var": -0.672489,
+   "cours": 8.828,
+   "var": 0.3181804,
    "per": null,
    "ca": 19441999872,
    "resultat": -894000000,
@@ -190,16 +190,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "MT.AS",
    "nom": "ARCELORMITTAL SA",
    "secteur": "Basic Materials",
    "devise": "EUR",
-   "cours": 55.12,
-   "var": 0.4008699,
-   "per": 46.711864,
+   "cours": 54.16,
+   "var": 0.5569982,
+   "per": 45.898308,
    "ca": 63654998016,
    "resultat": 1044000000,
    "div_rate": 0.52,
@@ -207,13 +207,13 @@
    "cac40": true,
    "divs": {
     "2018": 0.0842,
-    "2019": 0.1858,
+    "2019": 0.1861,
     "2021": 0.2459,
-    "2022": 0.3531,
-    "2023": 0.4088,
-    "2024": 0.4646,
-    "2025": 0.511,
-    "2026": 0.5428
+    "2022": 0.3537,
+    "2023": 0.4095,
+    "2024": 0.4653,
+    "2025": 0.5119,
+    "2026": 0.5433
    },
    "events": {
     "resultats": "2027-02-04",
@@ -253,16 +253,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "CS.PA",
    "nom": "AXA",
    "secteur": "Financial Services",
    "devise": "EUR",
-   "cours": 46.34,
-   "var": 0.0,
-   "per": 12.490566,
+   "cours": 46.24,
+   "var": -0.30178785,
+   "per": 12.463613,
    "ca": 96794001408,
    "resultat": 7654000128,
    "div_rate": 2.32,
@@ -319,16 +319,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "BNP.PA",
    "nom": "BNP PARIBAS ACT.A",
    "secteur": "Financial Services",
    "devise": "EUR",
-   "cours": 91.84,
-   "var": 0.3715807,
-   "per": 8.034995,
+   "cours": 90.95,
+   "var": -0.87184286,
+   "per": 7.95713,
    "ca": 52680998912,
    "resultat": 13285000192,
    "div_rate": 6.46,
@@ -384,16 +384,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "EN.PA",
    "nom": "BOUYGUES",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 45.89,
-   "var": 0.54776514,
-   "per": 22.945,
+   "cours": 46.16,
+   "var": 0.39147523,
+   "per": 23.08,
    "ca": 56682000384,
    "resultat": 769000000,
    "div_rate": 2.1,
@@ -450,16 +450,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "CAP.PA",
    "nom": "CAPGEMINI",
    "secteur": "Technology",
    "devise": "EUR",
-   "cours": 126.25,
-   "var": 1.0404186,
-   "per": 16.041931,
+   "cours": 124.05,
+   "var": -1.1947432,
+   "per": 15.762389,
    "ca": 23439998976,
    "resultat": 1375000064,
    "div_rate": 3.4,
@@ -516,16 +516,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "CA.PA",
    "nom": "CARREFOUR",
    "secteur": "Consumer Defensive",
    "devise": "EUR",
-   "cours": 13.65,
-   "var": 0.73800313,
-   "per": 6.348837,
+   "cours": 13.57,
+   "var": 0.14759782,
+   "per": 6.3116274,
    "ca": 84606001152,
    "resultat": 911000000,
    "div_rate": 0.97,
@@ -582,16 +582,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "ACA.PA",
    "nom": "CREDIT AGRICOLE",
    "secteur": "Financial Services",
    "devise": "EUR",
-   "cours": 15.465,
-   "var": -0.16139199,
-   "per": 7.471015,
+   "cours": 15.4,
+   "var": -0.19443089,
+   "per": 7.439614,
    "ca": 27381999616,
    "resultat": 6246000128,
    "div_rate": 1.7,
@@ -647,16 +647,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "BN.PA",
    "nom": "DANONE",
    "secteur": "Consumer Defensive",
    "devise": "EUR",
-   "cours": 67.62,
-   "var": -0.41236934,
-   "per": 22.39073,
+   "cours": 67.24,
+   "var": -0.4736526,
+   "per": 22.2649,
    "ca": 27481999360,
    "resultat": 1944999936,
    "div_rate": 2.25,
@@ -713,16 +713,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "DSY.PA",
    "nom": "DASSAULT SYSTEMES",
    "secteur": "Technology",
    "devise": "EUR",
-   "cours": 22.68,
-   "var": 0.7107945,
-   "per": 22.909092,
+   "cours": 23.09,
+   "var": 1.1831747,
+   "per": 23.323233,
    "ca": 6298100224,
    "resultat": 1339600000,
    "div_rate": 0.27,
@@ -779,16 +779,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "EDEN.PA",
    "nom": "EDENRED",
    "secteur": "Financial Services",
    "devise": "EUR",
-   "cours": 24.08,
-   "var": -0.6600654,
-   "per": 11.689321,
+   "cours": 24.44,
+   "var": 1.3266985,
+   "per": 11.8640785,
    "ca": 2753999872,
    "resultat": 500000000,
    "div_rate": 1.33,
@@ -845,16 +845,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "ENGI.PA",
    "nom": "ENGIE",
    "secteur": "Utilities",
    "devise": "EUR",
-   "cours": 26.19,
-   "var": 0.9637625,
-   "per": 16.067486,
+   "cours": 26.4,
+   "var": 0.7249162,
+   "per": 16.19632,
    "ca": 70584999936,
    "resultat": 4064999936,
    "div_rate": 1.35,
@@ -910,16 +910,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "EL.PA",
    "nom": "ESSILORLUXOTTICA",
    "secteur": "Healthcare",
    "devise": "EUR",
-   "cours": 170.65,
-   "var": 0.41188407,
-   "per": 31.897196,
+   "cours": 170.15,
+   "var": 0.0,
+   "per": 31.803738,
    "ca": 29284999168,
    "resultat": 2494000128,
    "div_rate": 4.0,
@@ -976,16 +976,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "ERF.PA",
    "nom": "EUROFINS SCIENT.",
    "secteur": "Healthcare",
    "devise": "EUR",
-   "cours": 90.3,
-   "var": -0.044269744,
-   "per": 31.354166,
+   "cours": 90.54,
+   "var": 0.7119014,
+   "per": 31.4375,
    "ca": 7385500160,
    "resultat": 469900000,
    "div_rate": 0.72,
@@ -1041,16 +1041,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "RMS.PA",
    "nom": "HERMES INTL",
    "secteur": "Consumer Cyclical",
    "devise": "EUR",
-   "cours": 1232.0,
-   "var": 0.16260162,
-   "per": 28.651163,
+   "cours": 1230.5,
+   "var": 0.53104573,
+   "per": 28.61628,
    "ca": 16131000320,
    "resultat": 4515999744,
    "div_rate": 18.0,
@@ -1107,15 +1107,15 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "KER.PA",
    "nom": "KERING",
    "secteur": "Consumer Cyclical",
    "devise": "EUR",
-   "cours": 166.62,
-   "var": -0.5371906,
+   "cours": 167.6,
+   "var": 0.4555321,
    "per": null,
    "ca": 14456000512,
    "resultat": -322000000,
@@ -1173,16 +1173,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "OR.PA",
    "nom": "L'OREAL",
    "secteur": "Consumer Defensive",
    "devise": "EUR",
-   "cours": 462.05,
-   "var": 0.17343909,
-   "per": 39.22326,
+   "cours": 461.75,
+   "var": -0.42053315,
+   "per": 39.197792,
    "ca": 45354799104,
    "resultat": 6306299904,
    "div_rate": 7.2,
@@ -1239,16 +1239,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "LR.PA",
    "nom": "LEGRAND",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 131.85,
-   "var": 0.4571475,
-   "per": 24.644861,
+   "cours": 129.85,
+   "var": -1.8140545,
+   "per": 24.27103,
    "ca": 10838599680,
    "resultat": 1419299968,
    "div_rate": 2.38,
@@ -1305,16 +1305,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "MC.PA",
    "nom": "LVMH",
    "secteur": "Consumer Cyclical",
    "devise": "EUR",
-   "cours": 384.3,
-   "var": -0.9537343,
-   "per": 17.484076,
+   "cours": 379.6,
+   "var": -0.24963388,
+   "per": 17.270247,
    "ca": 79641001984,
    "resultat": 10876999680,
    "div_rate": 13.0,
@@ -1371,16 +1371,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "ML.PA",
    "nom": "MICHELIN",
    "secteur": "Autre",
    "devise": "EUR",
-   "cours": 32.35,
-   "var": 0.810216,
-   "per": 3.1591797,
+   "cours": 32.2,
+   "var": 0.062151827,
+   "per": 3.1445315,
    "ca": null,
    "resultat": null,
    "div_rate": null,
@@ -1436,16 +1436,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "ORA.PA",
    "nom": "ORANGE",
    "secteur": "Communication Services",
    "devise": "EUR",
-   "cours": 16.135,
-   "var": 1.9589285,
-   "per": 3.974138,
+   "cours": 16.46,
+   "var": 1.6049278,
+   "per": 4.054187,
    "ca": 41491001344,
    "resultat": 3974000128,
    "div_rate": 0.75,
@@ -1502,16 +1502,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "RI.PA",
    "nom": "PERNOD RICARD",
    "secteur": "Consumer Defensive",
    "devise": "EUR",
-   "cours": 71.4,
-   "var": 0.39369905,
-   "per": 14.968554,
+   "cours": 70.78,
+   "var": -0.6457034,
+   "per": 14.838574,
    "ca": 9404000256,
    "resultat": 1203000064,
    "div_rate": 4.7,
@@ -1568,16 +1568,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "PUB.PA",
    "nom": "PUBLICIS GROUPE SA",
    "secteur": "Communication Services",
    "devise": "EUR",
-   "cours": 105.8,
-   "var": 0.18939827,
-   "per": 16.479752,
+   "cours": 104.5,
+   "var": -0.7604591,
+   "per": 16.277258,
    "ca": 17649999872,
    "resultat": 1622000000,
    "div_rate": 3.75,
@@ -1633,16 +1633,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "RNO.PA",
    "nom": "RENAULT",
    "secteur": "Consumer Cyclical",
    "devise": "EUR",
-   "cours": 26.8,
-   "var": 0.7518754,
-   "per": 8.195719,
+   "cours": 27.4,
+   "var": 2.3533776,
+   "per": 8.379205,
    "ca": 60534001664,
    "resultat": 947000000,
    "div_rate": 2.2,
@@ -1696,16 +1696,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "SAF.PA",
    "nom": "SAFRAN",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 320.4,
-   "var": -1.5365704,
-   "per": 34.414604,
+   "cours": 315.6,
+   "var": -0.5671039,
+   "per": 33.899033,
    "ca": 33568999424,
    "resultat": 3881999872,
    "div_rate": 3.35,
@@ -1761,16 +1761,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "SGO.PA",
    "nom": "SAINT GOBAIN",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 75.58,
-   "var": 1.3680315,
-   "per": 14.0222645,
+   "cours": 74.46,
+   "var": -0.7993585,
+   "per": 13.814471,
    "ca": 46226001920,
    "resultat": 2671000064,
    "div_rate": 2.3,
@@ -1826,16 +1826,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "SAN.PA",
    "nom": "SANOFI",
    "secteur": "Healthcare",
    "devise": "EUR",
-   "cours": 98.59,
-   "var": 0.26441014,
-   "per": 28.494219,
+   "cours": 99.18,
+   "var": 0.9568429,
+   "per": 28.66474,
    "ca": 50981998592,
    "resultat": 4139000064,
    "div_rate": 4.12,
@@ -1892,16 +1892,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "SU.PA",
    "nom": "SCHNEIDER ELECTRIC SE",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 225.6,
-   "var": -0.17698845,
-   "per": 27.115387,
+   "cours": 221.95,
+   "var": -2.332748,
+   "per": 26.676683,
    "ca": 42041999360,
    "resultat": 4737999872,
    "div_rate": 4.2,
@@ -1958,16 +1958,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "GLE.PA",
    "nom": "SOCIETE GENERALE",
    "secteur": "Financial Services",
    "devise": "EUR",
-   "cours": 66.31,
-   "var": 0.46969327,
-   "per": 8.136196,
+   "cours": 65.4,
+   "var": -0.8489957,
+   "per": 8.024541,
    "ca": 26538000384,
    "resultat": 6032000000,
    "div_rate": 1.75,
@@ -2023,15 +2023,15 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "STLAP.PA",
    "nom": "STELLANTIS NV",
    "secteur": "Consumer Cyclical",
    "devise": "EUR",
-   "cours": 3.2035,
-   "var": 3.288731,
+   "cours": 2.905,
+   "var": -0.5478525,
    "per": null,
    "ca": 161266008064,
    "resultat": -15528999936,
@@ -2083,37 +2083,37 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "STMPA.PA",
    "nom": "STMICROELECTRONICS",
    "secteur": "Technology",
    "devise": "EUR",
-   "cours": 38.23,
-   "var": 0.38077852,
-   "per": 78.02041,
+   "cours": 36.645,
+   "var": -3.463257,
+   "per": 74.78571,
    "ca": 13669000192,
    "resultat": 520000000,
    "div_rate": 0.33,
    "payout": 0.6316,
    "cac40": true,
    "divs": {
-    "2016": 0.2601,
-    "2017": 0.223,
-    "2018": 0.223,
-    "2019": 0.223,
-    "2020": 0.1728,
-    "2021": 0.2062,
-    "2022": 0.223,
-    "2023": 0.223,
-    "2024": 0.3066,
-    "2025": 0.3344,
-    "2026": 0.3344
+    "2016": 0.2607,
+    "2017": 0.2234,
+    "2018": 0.2234,
+    "2019": 0.2234,
+    "2020": 0.1731,
+    "2021": 0.2067,
+    "2022": 0.2234,
+    "2023": 0.2234,
+    "2024": 0.3072,
+    "2025": 0.3351,
+    "2026": 0.3351
    },
    "events": {
     "resultats": "2027-01-28",
-    "detachement": "2026-12-14"
+    "detachement": "2027-03-15"
    },
    "ratios": [
     {
@@ -2149,16 +2149,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "TEP.PA",
    "nom": "TELEPERFORMANCE",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 63.24,
-   "var": 2.0988102,
-   "per": 7.9949436,
+   "cours": 63.7,
+   "var": 1.6273141,
+   "per": 8.14578,
    "ca": 9976000512,
    "resultat": 464000000,
    "div_rate": 4.5,
@@ -2215,16 +2215,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "HO.PA",
    "nom": "THALES",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 269.2,
-   "var": -1.5722076,
-   "per": 37.07989,
+   "cours": 272.1,
+   "var": 1.0768636,
+   "per": 37.47934,
    "ca": 22820499456,
    "resultat": 1495800064,
    "div_rate": 4.0,
@@ -2281,16 +2281,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "TTE.PA",
    "nom": "TOTALENERGIES",
    "secteur": "Energy",
    "devise": "EUR",
-   "cours": 76.62,
-   "var": 0.64364314,
-   "per": 8.888632,
+   "cours": 75.35,
+   "var": -0.85526514,
+   "per": 8.7413,
    "ca": 214396993536,
    "resultat": 22417000448,
    "div_rate": 3.6,
@@ -2347,7 +2347,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "URW.AS",
@@ -2365,16 +2365,16 @@
    "divs": {},
    "events": {},
    "ratios": [],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "VIE.PA",
    "nom": "VEOLIA ENVIRON.",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 36.23,
-   "var": 0.75083554,
-   "per": 21.063953,
+   "cours": 36.67,
+   "var": 0.85234404,
+   "per": 21.319765,
    "ca": 44541001728,
    "resultat": 1254000000,
    "div_rate": 1.5,
@@ -2431,16 +2431,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "DG.PA",
    "nom": "VINCI",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 119.4,
-   "var": 0.58972585,
-   "per": 13.251942,
+   "cours": 119.8,
+   "var": 0.33500963,
+   "per": 13.296337,
    "ca": 75748999168,
    "resultat": 5085000192,
    "div_rate": 5.05,
@@ -2497,16 +2497,16 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   },
   {
    "ticker": "BVI.PA",
    "nom": "BUREAU VERITAS",
    "secteur": "Industrials",
    "devise": "EUR",
-   "cours": 32.97,
-   "var": 0.76405865,
-   "per": 29.176992,
+   "cours": 32.95,
+   "var": 0.12154639,
+   "per": 29.159292,
    "ca": 6748100096,
    "resultat": 503600000,
    "div_rate": 0.92,
@@ -2562,7 +2562,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-14"
+   "slow_maj": "2026-12-15"
   }
  ]
 }
