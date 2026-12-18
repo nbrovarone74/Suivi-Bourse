@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T21:51:47.292836Z",
+ "maj": "2026-12-18T01:16:56.942709Z",
  "actions": [
   {
    "ticker": "AI.PA",
@@ -27,42 +27,45 @@
     "2025": 3.0,
     "2026": 3.3636
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-19",
+    "detachement": "2026-05-18"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 25.1,
+     "ps": 2.3,
      "pfcf": 27.3,
      "pb": 2.9,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 30.0,
+     "ps": 3.3,
      "pfcf": 32.1,
      "pb": 3.8,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 27.4,
+     "ps": 3.3,
      "pfcf": 32.3,
      "pb": 3.4,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 26.4,
+     "ps": 3.4,
      "pfcf": 34.6,
      "pb": 3.5,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "AIR.PA",
@@ -88,42 +91,45 @@
     "2025": 3.0,
     "2026": 3.2
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-18",
+    "detachement": "2026-04-21"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 20.6,
+     "ps": 1.5,
      "pfcf": 22.9,
      "pb": 6.8,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 29.1,
+     "ps": 1.7,
      "pfcf": 34.4,
      "pb": 6.2,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 28.9,
+     "ps": 1.8,
      "pfcf": 32.7,
      "pb": 6.2,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 30.1,
+     "ps": 2.1,
      "pfcf": 38.7,
      "pb": 6.0,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "ALO.PA",
@@ -146,12 +152,15 @@
     "2022": 0.2358,
     "2023": 0.2358
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-05-12",
+    "detachement": "2023-07-17"
+   },
    "ratios": [
     {
      "annee": 2023,
      "pe": null,
-     "ps": null,
+     "ps": 0.6,
      "pfcf": 57.8,
      "pb": 1.1,
      "evebitda": null
@@ -159,29 +168,29 @@
     {
      "annee": 2024,
      "pe": null,
-     "ps": null,
+     "ps": 0.3,
      "pfcf": null,
      "pb": 0.7,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 65.7,
+     "ps": 0.5,
      "pfcf": 19.2,
      "pb": 0.9,
      "evebitda": null
     },
     {
      "annee": 2026,
-     "pe": null,
-     "ps": null,
+     "pe": 40.4,
+     "ps": 0.6,
      "pfcf": 34.6,
      "pb": 1.1,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "MT.AS",
@@ -198,50 +207,53 @@
    "cac40": true,
    "divs": {
     "2018": 0.0842,
-    "2019": 0.1873,
+    "2019": 0.1862,
     "2021": 0.2459,
-    "2022": 0.3558,
-    "2023": 0.412,
-    "2024": 0.4682,
-    "2025": 0.515,
-    "2026": 0.5449
+    "2022": 0.3538,
+    "2023": 0.4097,
+    "2024": 0.4656,
+    "2025": 0.5121,
+    "2026": 0.5434
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-04",
+    "detachement": "2026-11-12"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 2.4,
+     "ps": 0.2,
      "pfcf": 2.9,
      "pb": 0.4,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 23.6,
+     "ps": 0.3,
      "pfcf": 6.9,
      "pb": 0.4,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 13.3,
+     "ps": 0.3,
      "pfcf": 38.6,
      "pb": 0.4,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 9.5,
+     "ps": 0.5,
      "pfcf": 63.2,
      "pb": 0.5,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "CS.PA",
@@ -269,42 +281,45 @@
     "2025": 2.15,
     "2026": 2.32
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-25",
+    "detachement": "2026-05-11"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 12.3,
+     "ps": 0.7,
      "pfcf": 7.1,
      "pb": 1.3,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 9.4,
+     "ps": 0.8,
      "pfcf": 18.7,
      "pb": 1.3,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 9.8,
+     "ps": 0.9,
      "pfcf": 6.2,
      "pb": 1.5,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 9.0,
+     "ps": 0.9,
      "pfcf": 3.8,
      "pb": 1.8,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "BNP.PA",
@@ -331,42 +346,45 @@
     "2025": 7.38,
     "2026": 5.8
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-02",
+    "detachement": "2026-09-24"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 7.1,
+     "ps": 1.4,
      "pfcf": null,
      "pb": 0.5,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 7.3,
+     "ps": 1.6,
      "pfcf": null,
      "pb": 0.6,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 6.2,
+     "ps": 1.4,
      "pfcf": null,
      "pb": 0.5,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 7.9,
+     "ps": 1.7,
      "pfcf": 2.0,
      "pb": 0.7,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "EN.PA",
@@ -394,42 +412,45 @@
     "2025": 2.0,
     "2026": 2.1
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-25",
+    "detachement": "2026-04-28"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 11.0,
+     "ps": 0.2,
      "pfcf": 42.1,
      "pb": 0.9,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 12.2,
+     "ps": 0.2,
      "pfcf": 4.8,
      "pb": 1.0,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 10.2,
+     "ps": 0.2,
      "pfcf": 4.0,
      "pb": 0.8,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 14.9,
+     "ps": 0.3,
      "pfcf": 5.7,
      "pb": 1.3,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "CAP.PA",
@@ -457,42 +478,45 @@
     "2025": 3.4,
     "2026": 3.4
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-16",
+    "detachement": "2026-06-02"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 17.7,
+     "ps": 1.2,
      "pfcf": 12.0,
      "pb": 2.8,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 20.1,
+     "ps": 1.4,
      "pfcf": 14.3,
      "pb": 3.1,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 16.7,
+     "ps": 1.2,
      "pfcf": 12.2,
      "pb": 2.3,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 15.6,
+     "ps": 1.1,
      "pfcf": 11.0,
      "pb": 2.1,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "CA.PA",
@@ -520,42 +544,45 @@
     "2025": 1.15,
     "2026": 1.18
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-16",
+    "detachement": "2026-07-28"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 8.7,
+     "ps": 0.1,
      "pfcf": 4.9,
      "pb": 1.0,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 7.2,
+     "ps": 0.1,
      "pfcf": 4.3,
      "pb": 1.0,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 12.8,
+     "ps": 0.1,
      "pfcf": 3.6,
      "pb": 0.8,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 30.3,
+     "ps": 0.1,
      "pfcf": 4.1,
      "pb": 0.9,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "ACA.PA",
@@ -582,42 +609,45 @@
     "2025": 1.1,
     "2026": 1.7
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-04",
+    "detachement": "2026-10-13"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 6.0,
+     "ps": 1.3,
      "pfcf": 70.6,
      "pb": 0.4,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 6.6,
+     "ps": 1.5,
      "pfcf": null,
      "pb": 0.5,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 6.3,
+     "ps": 1.5,
      "pfcf": null,
      "pb": 0.5,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 8.1,
+     "ps": 1.9,
      "pfcf": 3.0,
      "pb": 0.7,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "BN.PA",
@@ -645,42 +675,45 @@
     "2025": 2.15,
     "2026": 2.25
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-24",
+    "detachement": "2026-05-04"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 33.3,
+     "ps": 1.1,
      "pfcf": 15.1,
      "pb": 1.8,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 43.1,
+     "ps": 1.4,
      "pfcf": 14.5,
      "pb": 2.3,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 20.8,
+     "ps": 1.5,
      "pfcf": 14.4,
      "pb": 2.4,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 27.2,
+     "ps": 1.8,
      "pfcf": 18.0,
      "pb": 2.9,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "DSY.PA",
@@ -708,42 +741,45 @@
     "2025": 0.26,
     "2026": 0.27
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-03",
+    "detachement": "2026-05-27"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 47.8,
+     "ps": 7.8,
      "pfcf": 31.6,
      "pb": 6.0,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 56.0,
+     "ps": 9.8,
      "pfcf": 41.0,
      "pb": 7.4,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 37.2,
+     "ps": 7.1,
      "pfcf": 30.0,
      "pb": 4.9,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 26.5,
+     "ps": 5.0,
      "pfcf": 21.4,
      "pb": 3.6,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "EDEN.PA",
@@ -771,42 +807,45 @@
     "2025": 1.21,
     "2026": 1.33
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-03-02",
+    "detachement": "2026-06-10"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 34.8,
+     "ps": 6.2,
      "pfcf": 14.7,
      "pb": null,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 53.6,
+     "ps": 5.4,
      "pfcf": 15.6,
      "pb": null,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 15.8,
+     "ps": 2.7,
      "pfcf": 9.4,
      "pb": null,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 8.9,
+     "ps": 1.5,
      "pfcf": 4.2,
      "pb": null,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "ENGI.PA",
@@ -833,42 +872,45 @@
     "2025": 1.48,
     "2026": 1.35
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-25",
+    "detachement": "2026-04-30"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 223.1,
+     "ps": 0.3,
      "pfcf": 14.7,
      "pb": 0.9,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 18.1,
+     "ps": 0.5,
      "pfcf": 6.7,
      "pb": 1.3,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 9.3,
+     "ps": 0.5,
      "pfcf": 9.9,
      "pb": 1.1,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 14.8,
+     "ps": 0.8,
      "pfcf": null,
      "pb": 1.7,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "EL.PA",
@@ -896,42 +938,45 @@
     "2025": 3.95,
     "2026": 4.0
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-11",
+    "detachement": "2026-05-05"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 34.3,
+     "ps": 3.0,
      "pfcf": 23.0,
      "pb": 2.0,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 35.0,
+     "ps": 3.2,
      "pfcf": 24.1,
      "pb": 2.1,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 45.9,
+     "ps": 4.1,
      "pfcf": 32.1,
      "pb": 2.7,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 54.2,
+     "ps": 4.4,
      "pfcf": 33.2,
      "pb": 3.2,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "ERF.PA",
@@ -958,42 +1003,45 @@
     "2025": 0.6,
     "2026": 0.72
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-01-28",
+    "detachement": "2026-04-28"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 21.8,
+     "ps": 1.9,
      "pfcf": 27.1,
      "pb": 2.7,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 37.6,
+     "ps": 1.7,
      "pfcf": 24.2,
      "pb": 2.2,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 23.6,
+     "ps": 1.3,
      "pfcf": 11.7,
      "pb": 1.7,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 24.5,
+     "ps": 1.5,
      "pfcf": 19.5,
      "pb": 2.4,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "RMS.PA",
@@ -1021,42 +1069,45 @@
     "2025": 26.0,
     "2026": 18.0
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-12",
+    "detachement": "2026-04-21"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 45.0,
+     "ps": 13.0,
      "pfcf": 41.2,
      "pb": 12.1,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 46.7,
+     "ps": 15.0,
      "pfcf": 57.9,
      "pb": 13.2,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 52.9,
+     "ps": 16.0,
      "pfcf": 59.8,
      "pb": 14.0,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 49.3,
+     "ps": 13.9,
      "pfcf": 52.8,
      "pb": 11.8,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "KER.PA",
@@ -1084,42 +1135,45 @@
     "2025": 6.0,
     "2026": 4.0
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-09",
+    "detachement": "2026-06-02"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 16.2,
+     "ps": 2.9,
      "pfcf": 18.1,
      "pb": 4.2,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 16.4,
+     "ps": 2.5,
      "pfcf": 26.5,
      "pb": 3.2,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 25.8,
+     "ps": 1.7,
      "pfcf": 20.9,
      "pb": 2.0,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 510.2,
+     "ps": 2.5,
      "pfcf": 16.3,
      "pb": 2.5,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "OR.PA",
@@ -1147,42 +1201,45 @@
     "2025": 7.0,
     "2026": 7.2
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-11",
+    "detachement": "2026-04-29"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 31.4,
+     "ps": 4.7,
      "pfcf": 36.2,
      "pb": 6.6,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 39.1,
+     "ps": 5.9,
      "pfcf": 39.4,
      "pb": 8.3,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 28.6,
+     "ps": 4.2,
      "pfcf": 27.5,
      "pb": 5.5,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 32.0,
+     "ps": 4.4,
      "pfcf": 27.3,
      "pb": 5.6,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "LR.PA",
@@ -1210,42 +1267,45 @@
     "2025": 2.2,
     "2026": 2.38
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-10",
+    "detachement": "2026-05-29"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 20.1,
+     "ps": 2.4,
      "pfcf": 19.4,
      "pb": 3.0,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 21.9,
+     "ps": 2.9,
      "pfcf": 15.6,
      "pb": 3.7,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 21.3,
+     "ps": 2.9,
      "pfcf": 19.2,
      "pb": 3.3,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 27.0,
+     "ps": 3.5,
      "pfcf": 25.1,
      "pb": 4.6,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "MC.PA",
@@ -1273,42 +1333,45 @@
     "2025": 13.0,
     "2026": 13.0
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-01-26",
+    "detachement": "2026-12-01"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 24.3,
+     "ps": 4.3,
      "pfcf": 26.7,
      "pb": 6.2,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 24.2,
+     "ps": 4.3,
      "pfcf": 34.6,
      "pb": 6.0,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 25.3,
+     "ps": 3.7,
      "pfcf": 23.7,
      "pb": 4.7,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 29.5,
+     "ps": 4.0,
      "pfcf": 22.5,
      "pb": 4.7,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "ML.PA",
@@ -1336,42 +1399,44 @@
     "2025": 1.38,
     "2026": 1.38
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-11"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 9.3,
+     "ps": 0.6,
      "pfcf": null,
      "pb": 1.1,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 11.8,
+     "ps": 0.8,
      "pfcf": 7.7,
      "pb": 1.3,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 12.1,
+     "ps": 0.8,
      "pfcf": 10.8,
      "pb": 1.2,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 12.2,
+     "ps": 0.7,
      "pfcf": 10.9,
      "pb": 1.1,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "ORA.PA",
@@ -1399,42 +1464,45 @@
     "2025": 0.75,
     "2026": 0.75
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-18",
+    "detachement": "2026-12-01"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 12.7,
+     "ps": 0.6,
      "pfcf": 10.0,
      "pb": 0.8,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 12.1,
+     "ps": 0.7,
      "pfcf": 6.7,
      "pb": 0.9,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 11.7,
+     "ps": 0.6,
      "pfcf": 8.1,
      "pb": 0.8,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 101.4,
+     "ps": 0.9,
      "pfcf": 11.4,
      "pb": 1.3,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "RI.PA",
@@ -1462,42 +1530,45 @@
     "2025": 4.7,
     "2026": 4.7
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-18",
+    "detachement": "2026-11-25"
+   },
    "ratios": [
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 23.0,
+     "ps": 4.2,
      "pfcf": 38.5,
      "pb": 3.3,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 21.7,
+     "ps": 2.7,
      "pfcf": 33.4,
      "pb": 2.0,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 13.1,
+     "ps": 1.9,
      "pfcf": 19.0,
      "pb": 1.4,
      "evebitda": null
     },
     {
      "annee": 2026,
-     "pe": null,
-     "ps": null,
+     "pe": 13.4,
+     "ps": 1.7,
      "pfcf": 13.5,
      "pb": 1.0,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "PUB.PA",
@@ -1524,42 +1595,45 @@
     "2025": 3.6,
     "2026": 3.75
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-02",
+    "detachement": "2026-07-01"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 12.3,
+     "ps": 1.1,
      "pfcf": 6.7,
      "pb": 1.6,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 16.2,
+     "ps": 1.4,
      "pfcf": 11.3,
      "pb": 2.2,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 15.7,
+     "ps": 1.6,
      "pfcf": 12.5,
      "pb": 2.3,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 13.6,
+     "ps": 1.3,
      "pfcf": 8.3,
      "pb": 2.1,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "RNO.PA",
@@ -1584,28 +1658,31 @@
     "2025": 2.2,
     "2026": 2.2
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-18",
+    "detachement": "2026-05-08"
+   },
    "ratios": [
     {
      "annee": 2022,
      "pe": null,
-     "ps": null,
+     "ps": 0.2,
      "pfcf": 9.8,
      "pb": 0.3,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 4.6,
+     "ps": 0.2,
      "pfcf": 7.7,
      "pb": 0.4,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 17.3,
+     "ps": 0.2,
      "pfcf": 3.3,
      "pb": 0.5,
      "evebitda": null
@@ -1613,13 +1690,13 @@
     {
      "annee": 2025,
      "pe": null,
-     "ps": null,
+     "ps": 0.2,
      "pfcf": null,
      "pb": 0.5,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "SAF.PA",
@@ -1646,20 +1723,23 @@
     "2025": 2.9,
     "2026": 3.35
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-09",
+    "detachement": "2026-05-26"
+   },
    "ratios": [
     {
      "annee": 2022,
      "pe": null,
-     "ps": null,
+     "ps": 2.5,
      "pfcf": 18.6,
      "pb": 4.8,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 19.8,
+     "ps": 2.8,
      "pfcf": 22.4,
      "pb": 5.7,
      "evebitda": null
@@ -1667,21 +1747,21 @@
     {
      "annee": 2024,
      "pe": null,
-     "ps": null,
+     "ps": 3.2,
      "pfcf": 27.7,
      "pb": 8.7,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 17.3,
+     "ps": 4.0,
      "pfcf": 31.6,
      "pb": 8.4,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "SGO.PA",
@@ -1708,42 +1788,45 @@
     "2025": 2.2,
     "2026": 2.3
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-18",
+    "detachement": "2026-06-08"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 7.9,
+     "ps": 0.5,
      "pfcf": 6.2,
      "pb": 1.0,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 12.7,
+     "ps": 0.7,
      "pfcf": 8.2,
      "pb": 1.4,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 15.2,
+     "ps": 0.9,
      "pfcf": 12.2,
      "pb": 1.7,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 15.0,
+     "ps": 0.9,
      "pfcf": 12.4,
      "pb": 1.7,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "SAN.PA",
@@ -1771,11 +1854,14 @@
     "2025": 3.92,
     "2026": 4.12
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-01-28",
+    "detachement": "2026-05-05"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
+     "pe": 2.2,
      "ps": null,
      "pfcf": 13.4,
      "pb": 1.5,
@@ -1783,7 +1869,7 @@
     },
     {
      "annee": 2023,
-     "pe": null,
+     "pe": 20.9,
      "ps": null,
      "pfcf": 15.3,
      "pb": 1.5,
@@ -1791,7 +1877,7 @@
     },
     {
      "annee": 2024,
-     "pe": null,
+     "pe": 21.2,
      "ps": null,
      "pfcf": 20.0,
      "pb": 1.5,
@@ -1799,14 +1885,14 @@
     },
     {
      "annee": 2025,
-     "pe": null,
+     "pe": 13.0,
      "ps": null,
      "pfcf": 13.9,
      "pb": 1.4,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "SU.PA",
@@ -1834,42 +1920,45 @@
     "2025": 3.9,
     "2026": 4.2
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-18",
+    "detachement": "2026-05-11"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 21.3,
+     "ps": 2.1,
      "pfcf": 22.4,
      "pb": 2.9,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 25.7,
+     "ps": 2.8,
      "pfcf": 22.3,
      "pb": 3.8,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 32.0,
+     "ps": 3.5,
      "pfcf": 32.5,
      "pb": 4.4,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 32.0,
+     "ps": 3.3,
      "pfcf": 28.8,
      "pb": 5.5,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "GLE.PA",
@@ -1896,11 +1985,14 @@
     "2025": 1.7,
     "2026": 1.75
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-04",
+    "detachement": "2026-10-05"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
+     "pe": 15.7,
      "ps": null,
      "pfcf": 0.6,
      "pb": 0.3,
@@ -1908,7 +2000,7 @@
     },
     {
      "annee": 2023,
-     "pe": null,
+     "pe": 11.1,
      "ps": null,
      "pfcf": 0.7,
      "pb": 0.3,
@@ -1916,7 +2008,7 @@
     },
     {
      "annee": 2024,
-     "pe": null,
+     "pe": 6.2,
      "ps": null,
      "pfcf": null,
      "pb": 0.3,
@@ -1924,14 +2016,14 @@
     },
     {
      "annee": 2025,
-     "pe": null,
+     "pe": 10.1,
      "ps": null,
      "pfcf": null,
      "pb": 0.7,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "STLAP.PA",
@@ -1953,28 +2045,31 @@
     "2024": 1.55,
     "2025": 0.68
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-01-28",
+    "detachement": "2025-04-22"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 2.5,
+     "ps": 0.2,
      "pfcf": 3.8,
      "pb": 0.6,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 3.6,
+     "ps": 0.3,
      "pfcf": 8.2,
      "pb": 0.8,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 6.9,
+     "ps": 0.2,
      "pfcf": null,
      "pb": 0.4,
      "evebitda": null
@@ -1982,13 +2077,13 @@
     {
      "annee": 2025,
      "pe": null,
-     "ps": null,
+     "ps": 0.2,
      "pfcf": null,
      "pb": 0.5,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "STMPA.PA",
@@ -2004,54 +2099,57 @@
    "payout": 0.6316,
    "cac40": true,
    "divs": {
-    "2016": 0.2622,
-    "2017": 0.2247,
-    "2018": 0.2247,
-    "2019": 0.2247,
-    "2020": 0.1742,
-    "2021": 0.2079,
-    "2022": 0.2247,
-    "2023": 0.2247,
-    "2024": 0.309,
-    "2025": 0.3371,
-    "2026": 0.3371
+    "2016": 0.2607,
+    "2017": 0.2235,
+    "2018": 0.2235,
+    "2019": 0.2235,
+    "2020": 0.1732,
+    "2021": 0.2067,
+    "2022": 0.2235,
+    "2023": 0.2235,
+    "2024": 0.3073,
+    "2025": 0.3352,
+    "2026": 0.3352
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-01-28",
+    "detachement": "2027-03-15"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 7.9,
+     "ps": 1.8,
      "pfcf": 19.0,
      "pb": 2.3,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 10.1,
+     "ps": 2.4,
      "pfcf": 28.1,
      "pb": 2.4,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 14.6,
+     "ps": 1.6,
      "pfcf": null,
      "pb": 1.2,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 124.7,
+     "ps": 1.7,
      "pfcf": null,
      "pb": 1.1,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "TEP.PA",
@@ -2079,42 +2177,45 @@
     "2025": 4.2,
     "2026": 4.5
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-25",
+    "detachement": "2026-05-26"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 20.7,
+     "ps": 1.6,
      "pfcf": 13.1,
      "pb": 3.6,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 13.2,
+     "ps": 1.0,
      "pfcf": 7.0,
      "pb": 1.9,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 9.5,
+     "ps": 0.5,
      "pfcf": 3.1,
      "pb": 1.1,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
+     "pe": 7.4,
      "ps": null,
      "pfcf": 2.6,
      "pb": 0.9,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "HO.PA",
@@ -2142,42 +2243,45 @@
     "2025": 3.8,
     "2026": 4.0
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-03-02",
+    "detachement": "2026-12-02"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 22.6,
+     "ps": 1.4,
      "pfcf": 10.1,
      "pb": 3.5,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 27.4,
+     "ps": 1.5,
      "pfcf": 31.3,
      "pb": 4.1,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 20.1,
+     "ps": 1.4,
      "pfcf": 14.1,
      "pb": 3.8,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 28.3,
+     "ps": 2.1,
      "pfcf": 18.4,
      "pb": 5.9,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "TTE.PA",
@@ -2205,42 +2309,45 @@
     "2025": 4.13,
     "2026": 2.6
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-10",
+    "detachement": "2026-12-31"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 7.5,
+     "ps": 0.6,
      "pfcf": 4.6,
      "pb": 1.3,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 7.1,
+     "ps": 0.7,
      "pfcf": 6.3,
      "pb": 1.2,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 8.0,
+     "ps": 0.6,
      "pfcf": 7.5,
      "pb": 1.0,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 9.6,
+     "ps": 0.7,
      "pfcf": 11.5,
      "pb": 1.0,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "URW.AS",
@@ -2258,7 +2365,7 @@
    "divs": {},
    "events": {},
    "ratios": [],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "VIE.PA",
@@ -2286,42 +2393,45 @@
     "2025": 1.4,
     "2026": 1.5
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-17",
+    "detachement": "2026-05-11"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 24.0,
+     "ps": 0.4,
      "pfcf": 4.1,
      "pb": 1.4,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 24.0,
+     "ps": 0.5,
      "pfcf": 4.1,
      "pb": 1.7,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 19.4,
+     "ps": 0.4,
      "pfcf": 3.9,
      "pb": 1.5,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 19.3,
+     "ps": 0.5,
      "pfcf": 4.2,
      "pb": 2.0,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "DG.PA",
@@ -2349,42 +2459,45 @@
     "2025": 4.75,
     "2026": 5.05
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-10",
+    "detachement": "2026-10-13"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 12.5,
+     "ps": 0.8,
      "pfcf": 8.9,
      "pb": 2.0,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 13.9,
+     "ps": 0.9,
      "pfcf": 9.0,
      "pb": 2.3,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 11.8,
+     "ps": 0.8,
      "pfcf": 7.3,
      "pb": 1.9,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 13.9,
+     "ps": 0.9,
      "pfcf": 8.3,
      "pb": 2.2,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   },
   {
    "ticker": "BVI.PA",
@@ -2411,42 +2524,45 @@
     "2025": 0.9,
     "2026": 0.92
    },
-   "events": {},
+   "events": {
+    "resultats": "2027-02-25",
+    "detachement": "2026-05-26"
+   },
    "ratios": [
     {
      "annee": 2022,
-     "pe": null,
-     "ps": null,
+     "pe": 24.1,
+     "ps": 2.0,
      "pfcf": 15.8,
      "pb": 6.0,
      "evebitda": null
     },
     {
      "annee": 2023,
-     "pe": null,
-     "ps": null,
+     "pe": 20.8,
+     "ps": 1.8,
      "pfcf": 15.7,
      "pb": 5.4,
      "evebitda": null
     },
     {
      "annee": 2024,
-     "pe": null,
-     "ps": null,
+     "pe": 23.5,
+     "ps": 2.1,
      "pfcf": 15.3,
      "pb": 6.7,
      "evebitda": null
     },
     {
      "annee": 2025,
-     "pe": null,
-     "ps": null,
+     "pe": 20.7,
+     "ps": 1.9,
      "pfcf": 14.0,
      "pb": 7.0,
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-17"
+   "slow_maj": "2026-12-18"
   }
  ]
 }
