@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T23:57:00.595639Z",
+ "maj": "2026-12-25T05:17:13.093201Z",
  "actions": [
   {
    "ticker": "AI.PA",
@@ -8,7 +8,7 @@
    "devise": "EUR",
    "cours": 186.0,
    "var": 0.60579574,
-   "per": 33.51351,
+   "per": 33.695652,
    "ca": 27045900288,
    "resultat": 3539399936,
    "div_rate": 3.36,
@@ -65,7 +65,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "AIR.PA",
@@ -74,7 +74,7 @@
    "devise": "EUR",
    "cours": 210.2,
    "var": -0.07131407,
-   "per": 26.948717,
+   "per": 26.914213,
    "ca": 76629000192,
    "resultat": 6167000064,
    "div_rate": 3.2,
@@ -129,7 +129,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "ALO.PA",
@@ -190,7 +190,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "MT.AS",
@@ -199,7 +199,7 @@
    "devise": "EUR",
    "cours": 57.36,
    "var": 0.59628224,
-   "per": 48.610172,
+   "per": 49.025642,
    "ca": 63654998016,
    "resultat": 1044000000,
    "div_rate": 0.52,
@@ -207,13 +207,13 @@
    "cac40": true,
    "divs": {
     "2018": 0.0842,
-    "2019": 0.1871,
+    "2019": 0.1868,
     "2021": 0.2459,
-    "2022": 0.3555,
-    "2023": 0.4116,
-    "2024": 0.4677,
-    "2025": 0.5145,
-    "2026": 0.5447
+    "2022": 0.355,
+    "2023": 0.411,
+    "2024": 0.4671,
+    "2025": 0.5138,
+    "2026": 0.5443
    },
    "events": {
     "resultats": "2027-02-04",
@@ -253,7 +253,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "CS.PA",
@@ -319,7 +319,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "BNP.PA",
@@ -328,7 +328,7 @@
    "devise": "EUR",
    "cours": 95.51,
    "var": 0.22035581,
-   "per": 8.35608,
+   "per": 8.370728,
    "ca": 52680998912,
    "resultat": 13285000192,
    "div_rate": 6.46,
@@ -384,7 +384,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "EN.PA",
@@ -450,7 +450,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "CAP.PA",
@@ -516,7 +516,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "CA.PA",
@@ -525,7 +525,7 @@
    "devise": "EUR",
    "cours": 13.375,
    "var": 0.9433962,
-   "per": 6.22093,
+   "per": 6.279342,
    "ca": 84606001152,
    "resultat": 911000000,
    "div_rate": 0.97,
@@ -582,7 +582,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "ACA.PA",
@@ -647,7 +647,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "BN.PA",
@@ -713,7 +713,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "DSY.PA",
@@ -779,7 +779,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "EDEN.PA",
@@ -788,7 +788,7 @@
    "devise": "EUR",
    "cours": 25.51,
    "var": 0.43307328,
-   "per": 12.383495,
+   "per": 12.443903,
    "ca": 2753999872,
    "resultat": 500000000,
    "div_rate": 1.33,
@@ -845,7 +845,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "ENGI.PA",
@@ -910,7 +910,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "EL.PA",
@@ -976,7 +976,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "ERF.PA",
@@ -1041,7 +1041,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "RMS.PA",
@@ -1107,7 +1107,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "KER.PA",
@@ -1173,7 +1173,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "OR.PA",
@@ -1239,7 +1239,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "LR.PA",
@@ -1305,7 +1305,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "MC.PA",
@@ -1371,7 +1371,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "ML.PA",
@@ -1436,7 +1436,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "ORA.PA",
@@ -1502,7 +1502,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "RI.PA",
@@ -1568,7 +1568,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "PUB.PA",
@@ -1633,7 +1633,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "RNO.PA",
@@ -1642,7 +1642,7 @@
    "devise": "EUR",
    "cours": 29.2,
    "var": 2.0622165,
-   "per": 8.929664,
+   "per": 9.125,
    "ca": 60534001664,
    "resultat": 947000000,
    "div_rate": 2.2,
@@ -1696,7 +1696,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "SAF.PA",
@@ -1705,7 +1705,7 @@
    "devise": "EUR",
    "cours": 331.2,
    "var": 0.69930625,
-   "per": 35.57465,
+   "per": 35.80541,
    "ca": 33568999424,
    "resultat": 3881999872,
    "div_rate": 3.35,
@@ -1761,7 +1761,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "SGO.PA",
@@ -1826,7 +1826,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "SAN.PA",
@@ -1835,7 +1835,7 @@
    "devise": "EUR",
    "cours": 100.8,
    "var": 0.13908145,
-   "per": 29.132948,
+   "per": 29.302326,
    "ca": 50981998592,
    "resultat": 4139000064,
    "div_rate": 4.12,
@@ -1892,7 +1892,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "SU.PA",
@@ -1958,7 +1958,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "GLE.PA",
@@ -1967,7 +1967,7 @@
    "devise": "EUR",
    "cours": 69.98,
    "var": 0.2722488,
-   "per": 8.586504,
+   "per": 8.618227,
    "ca": 26538000384,
    "resultat": 6032000000,
    "div_rate": 1.75,
@@ -2023,7 +2023,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "STLAP.PA",
@@ -2083,7 +2083,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "STMPA.PA",
@@ -2092,24 +2092,24 @@
    "devise": "EUR",
    "cours": 42.475,
    "var": 1.3239511,
-   "per": 86.68367,
+   "per": 88.489586,
    "ca": 13669000192,
    "resultat": 520000000,
    "div_rate": 0.34,
    "payout": 0.6316,
    "cac40": true,
    "divs": {
-    "2016": 0.2619,
-    "2017": 0.2245,
-    "2018": 0.2245,
-    "2019": 0.2245,
-    "2020": 0.174,
-    "2021": 0.2077,
-    "2022": 0.2245,
-    "2023": 0.2245,
-    "2024": 0.3087,
-    "2025": 0.3367,
-    "2026": 0.3367
+    "2016": 0.2615,
+    "2017": 0.2242,
+    "2018": 0.2242,
+    "2019": 0.2242,
+    "2020": 0.1737,
+    "2021": 0.2074,
+    "2022": 0.2242,
+    "2023": 0.2242,
+    "2024": 0.3083,
+    "2025": 0.3363,
+    "2026": 0.3363
    },
    "events": {
     "resultats": "2027-01-28",
@@ -2149,7 +2149,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "TEP.PA",
@@ -2158,7 +2158,7 @@
    "devise": "EUR",
    "cours": 63.16,
    "var": 0.5732494,
-   "per": 7.9848294,
+   "per": 8.035624,
    "ca": 9976000512,
    "resultat": 464000000,
    "div_rate": 4.5,
@@ -2215,7 +2215,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "HO.PA",
@@ -2281,7 +2281,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "TTE.PA",
@@ -2347,7 +2347,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "URW.AS",
@@ -2365,7 +2365,7 @@
    "divs": {},
    "events": {},
    "ratios": [],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "VIE.PA",
@@ -2431,7 +2431,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "DG.PA",
@@ -2440,7 +2440,7 @@
    "devise": "EUR",
    "cours": 116.6,
    "var": 0.38742742,
-   "per": 12.941176,
+   "per": 12.98441,
    "ca": 75748999168,
    "resultat": 5085000192,
    "div_rate": 5.05,
@@ -2497,7 +2497,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   },
   {
    "ticker": "BVI.PA",
@@ -2562,7 +2562,7 @@
      "evebitda": null
     }
    ],
-   "slow_maj": "2026-12-24"
+   "slow_maj": "2026-12-25"
   }
  ]
 }
